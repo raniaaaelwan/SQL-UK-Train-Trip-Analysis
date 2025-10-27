@@ -54,5 +54,5 @@ These resources together document the entire analytical process — from underst
 ---
 
 ## 👩‍💻 Author
-**Rania Sami Mohamed Elwan**  
+**Rania Elwan**  
 _Data Analyst | SQL | Power BI | Tableau | Excel_
